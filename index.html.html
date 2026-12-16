@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>華語教學 AI 互動工具箱</title>
+  <style>
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: #f4efe6;
+      color: #2c2520;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #fbf8f3;
+      padding: 36px;
+      border-radius: 20px;
+      border: 1px solid #e2d9c8;
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.08);
+    }
+    h1 {
+      text-align: center;
+      font-size: 28px;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+    p.subtitle {
+      text-align: center;
+      color: #6b5e54;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    a.card {
+      display: block;
+      padding: 20px;
+      background: #f0e8da;
+      color: #2c2520;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 14px;
+      border: 1px solid #d8cbb8;
+      transition: 0.15s;
+    }
+    a.card:hover {
+      background: #d97706;
+      color: #fbf8f3;
+      transform: translateY(-2px);
+    }
+    a.card.highlight {
+      grid-column: 1 / -1;
+      background: #d97706;
+      color: #fbf8f3;
+      text-align: center;
+      font-size: 20px;
+    }
+    a.card.highlight:hover {
+      background: #b45309;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 華語教學 AI 互動工具箱</h1>
+    <p class="subtitle">點擊下方按鈕即可進入互動故事與備課工具</p>
+    <div class="grid">
+      <a class="card highlight" href="./twine.html">🎮 進入 Twine 互動情境故事</a>
+      <a class="card" href="./video.html">🎬 AI 寫實微影片工作台</a>
+      <a class="card" href="./cards.html">🗂️ 功能學派情境任務卡</a>
+      <a class="card" href="./information_gap.html">🗣️ 資訊差口語任務 (Information Gap)</a>
+      <a class="card" href="./vocab_chart.html">🖼️ 生詞示意表徵圖</a>
+      <a class="card" href="./vocab_ppt.html">📊 華語生詞簡報提示詞</a>
+      <a class="card" href="./grammar_ppt.html">🧩 語法點簡報提示詞</a>
+      <a class="card" href="./error_fix.html">🩺 學習者偏誤診斷生成器</a>
+      <a class="card" href="./word_check.html">📖 當代中文斷詞與超綱比對</a>
+    </div>
+  </div>
+</body>
+</html>
